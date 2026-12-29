@@ -18,6 +18,20 @@ Here's a fictional example of the two records I'd want to compare before closing
 
 The last two rows suggest a swap. The drawing might also be out of date. Have the installer verify both ends before changing a live connection.
 
+[Try the four-room exercise](https://jordanpolasek.com/cabling-handoff/) or download the [blank port map](https://jordanpolasek.com/cabling-handoff/port-map.csv) and [worked CSV](https://jordanpolasek.com/cabling-handoff/example.csv).
+
+## Compare two cloud quotes
+
+My [cloud renewal calculator](https://jordanpolasek.com/cloud-renewal/) runs in the browser. Here's a test case for checking your own spreadsheet. Assume 25 seats and a 12-month term.
+
+| Plan | Per seat per month | One-time cost | First year | Break-even vs renewal |
+| --- | ---: | ---: | ---: | --- |
+| Renew | $24 | $0 | $7,200 | Baseline |
+| Option A | $18 | $1,050 | $6,450 | Month 7 |
+| Option B | $15 | $3,000 | $7,500 | Month 14 at unchanged rates |
+
+The lowest monthly rate costs $300 more than renewing in year one. Changing the term to 36 months makes Option B the least expensive of the three.
+
 ## Copyable support handoff
 
 Use this in your private ticket system. Keep passwords, recovery codes, client information and internal diagrams out of public issues.
