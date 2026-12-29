@@ -1,58 +1,45 @@
 # Jordan Polasek
 
-Founder & Managing Partner — **BVTech LLC**  
-Cloud • Networking • Cybersecurity • MSP Engineering  
-Texas, USA
+I founded [BVTech LLC](https://bvtech.org/jordan-polasek/) in 2013. I work on office networks, Microsoft 365 and cloud services for Texas businesses. I’m also studying cloud computing at Northwest Vista College.
 
----
+[Project portfolio](https://jordanpolasek.com/work/) · [Field notes](https://jordanpolasek.com/blog/) · [LinkedIn](https://www.linkedin.com/in/jordanbvtech)
 
-## About
+## From the ceiling to the switch
 
-I’m an IT professional and entrepreneur with 13+ years of hands-on experience building, securing, and operating real-world business technology environments.
+At [Outlaw Pickle in San Antonio](https://jordanpolasek.com/work/#outlaw-pickle), our team labeled roughly 180 Cat6 runs at both ends. A diagram in the equipment room connects a device on the ceiling to a particular port. That's a useful test of documentation. Can the next technician follow the connection without calling the installer?
 
-I specialize in **cloud infrastructure, networking, cybersecurity, and MSP architecture**, with a focus on systems that are practical, resilient, and defensible.
+Here's a fictional example of the two records I'd want to compare before closing a ticket.
 
-I currently operate a full-service MSP while completing a **Bachelor of Applied Technology in Cloud Computing**.
+| Location | Jack | Panel | Drawing | Observed | Follow-up |
+| --- | --- | --- | --- | --- | --- |
+| Front desk | A-07 | P1-07 | S1-04 | S1-04 | Check the desk workflow |
+| Packing bench | B-16 | P1-16 | S1-09 | S1-12 | Confirm the intended port |
+| Meeting room | C-02 | P1-02 | S1-12 | S1-09 | Check against the packing bench |
 
----
+The last two rows suggest a swap. The drawing might also be out of date. Have the installer verify both ends before changing a live connection.
 
-## Core Expertise
+## Copyable support handoff
 
-### ☁️ Cloud & Identity
-- AWS & Azure fundamentals
-- Microsoft 365 / Entra ID
-- IAM, access control, and tenant security
+Use this in your private ticket system. Keep passwords, recovery codes, client information and internal diagrams out of public issues.
 
-### 🌐 Networking
-- VLAN segmentation & routing
-- Firewalls, UniFi, Cisco
-- Structured cabling & PoE systems
+```markdown
+### Handoff
+- Business task affected and expected result
+- Time observed, including time zone
+- Scope and unaffected comparison
+- What was checked and what remains uncertain
+- Approved next step, owner and due date
+- Fallback if the change fails
+- Who repeated the task and confirmed the outcome
+```
 
-### 🔐 Cybersecurity
-- Defensive (blue-team) security
-- Email security (SPF, DKIM, DMARC)
-- Monitoring, logging, incident response
+For a provider change, use the [separate checklists for owners, IT leads and staff](https://jordanpolasek.com/it-handoff/).
 
-### 🛠 MSP Engineering
-- RMM tooling & automation
-- Client hardening standards
-- Documentation & long-term support design
+## Work and education
 
----
+- [Houston office installation](https://jordanpolasek.com/work/#houston) · Coordinating cabling with construction and the network equipment vendor.
+- [Training projects](https://jordanpolasek.com/work/#academy) · Practice exercises for students and support teams.
+- [Northwest Vista College](https://www.alamo.edu/nvc/news-events/share-your-story/listing/jordan-polasek/) · My July 2026 student story about running BVTech while studying cloud computing.
+- [2023 SuperOps MSP Awards](https://tubblog.co.uk/events/winners-superops-msp-awards-2023/) · Awards judge Richard Tubb lists BVTech LLC as Solo MSP of the Year.
 
-## Philosophy
-
-- Security is a process, not a product  
-- Simple systems fail less  
-- Documentation protects everyone  
-- Calm execution beats reactive chaos  
-
----
-
-## Why This Repo Exists
-
-This repository serves as a **professional bio and technical snapshot** — a single place to understand who I am, how I work, and what I build.
-
----
-
-🌐 https://www.bvtech.org
+For business inquiries or corrections, [contact BVTech](https://contact.bvtech.org/).
